@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hypesonic": {
+      "type": "http",
+      "url": "https://www.hypesonic.com/mcp"
+    }
+  }
+}

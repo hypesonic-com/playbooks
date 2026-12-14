@@ -1,0 +1,25 @@
+{
+  "name": "playbooks",
+  "description": "44 playbooks that make finished ads from a brand's website: TV spots, Meta, TikTok, LinkedIn, YouTube, billboards, banners and more. Includes the Hypesonic MCP.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Hypesonic",
+    "url": "https://www.hypesonic.com"
+  },
+  "homepage": "https://www.hypesonic.com/playbooks",
+  "repository": "https://github.com/hypesonic-com/playbooks",
+  "license": "MIT",
+  "icon": "assets/avatar.png",
+  "privacyPolicyUrl": "https://www.hypesonic.com/privacy",
+  "keywords": [
+    "ads",
+    "advertising",
+    "creative",
+    "marketing",
+    "video",
+    "ctv",
+    "meta-ads",
+    "tiktok",
+    "linkedin"
+  ]
+}

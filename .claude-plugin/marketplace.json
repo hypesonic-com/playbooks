@@ -1,0 +1,17 @@
+{
+  "name": "hypesonic",
+  "owner": {
+    "name": "Hypesonic",
+    "url": "https://www.hypesonic.com"
+  },
+  "metadata": {
+    "description": "Ad-making playbooks for AI agents, by Hypesonic."
+  },
+  "plugins": [
+    {
+      "name": "playbooks",
+      "source": "./",
+      "description": "44 playbooks that make finished ads from a brand's website, plus the Hypesonic MCP."
+    }
+  ]
+}
